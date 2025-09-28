@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/src/style.css" />
+    <title>client Guestbook</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <ul class="menu">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Contact</a></li>
+          <li><a href="#">Book</a></li>
+          <li><a href="#">Review</a></li>
+        </ul>
+
+        <p class="welcome-message">
+          Welcome to our hotel! ✨ Thank you for choosing us!
+        </p>
+        <h1>Guestbook</h1>
+      </nav>
+    </header>
+
+    <form id="form">
+      <input type="text" name="name" placeholder="Your name" required />
+      <input type="text" name="message" placeholder="Your message" required />
+      <button type="submit">Submit</button>
+    </form>
+
+    <section>
+      <h2 class="review-header">Here's what our guests have to say:</h2>
+      <div id="app"></div>
+    </section>
+    <footer>
+      <p>Hotel Andreea &copy; 2025</p>
+    </footer>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
