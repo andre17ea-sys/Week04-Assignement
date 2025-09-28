@@ -17,5 +17,7 @@ Future improvements could include better error handling on the frontend, adding 
 #Sources
 
 🔎 https://www.alexkates.dev/blog/how-i-built-a-guestbook-page-using-supabase-and-nextjs
+
 🔎https://nextjsstarter.com/blog/nextjs-api-routes-get-and-post-request-examples/
+
 🔎https://www.geeksforgeeks.org/javascript/how-to-use-the-javascript-fetch-api-to-get-data/
