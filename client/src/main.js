@@ -2,7 +2,7 @@ const reviewDisplaySection = document.getElementById("app");
 
 // Get all reviews from API + display + fetch get req
 async function fetchReview() {
-  const res = await fetch("http://localhost:8080/review");
+  const res = await fetch("https://guestbook-server-p7zu.onrender.com"); //("http://localhost:8080/review");
   const review = await res.json();
   createReview(review);
 }
@@ -38,7 +38,7 @@ form.addEventListener("submit", async (event) => {
   console.log(userReview);
 
   //post
-  const response = await fetch("http://localhost:8080/review", {
+  const response = await fetch("https://guestbook-server-p7zu.onrender.com", {
     headers: { "Content-Type": "application/json" },
     method: "POST",
     body: JSON.stringify(userReview),
