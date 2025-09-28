@@ -14,6 +14,13 @@ Some challenges appeared along the way. Deploying the client on Render required 
 
 Future improvements could include better error handling on the frontend, adding star rating visuals, improving UI/UX with animations, and adding pagination for many reviews.
 
+# Last two commit -"fix"
+At the last update, I replaced the localhost URLs in main.js with the deployed Render server URL. This change, I thought was necessary to make the app work correctly on mobile devices and other external clients, since, after testing on multiple devices, only works on the local machine. After testing again, was worst, even on my local machine- review list from database dissapeared. So, I changed it back to previous version. 
+
+--I could use some advise for this problem. I really don't know what I am doing wrong. It could be mobile settings related, but not sure.--
+
+                                                                # Many Thanks!
+
 #Sources
 
 🔎 https://www.alexkates.dev/blog/how-i-built-a-guestbook-page-using-supabase-and-nextjs
